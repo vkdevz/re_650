@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Enfield Continental GT 650 - Ultimate Café Racer Experience</title>
+    <meta name="description" content="Discover the Royal Enfield Continental GT 650 - A perfect blend of classic café racer aesthetics and modern engineering excellence.">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="styles/main.css" as="style">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-container">
+            <div class="loading-spinner"></div>
+            <div class="loading-text">Loading Continental GT 650...</div>
+        </div>
+    </div>
+
+    <!-- Fixed Background -->
+    <div class="fixed-background">
+        <div class="bg-grid"></div>
+        <div class="bg-particles"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/images/logo.jpg" alt="Royal Enfield">
+                <span>Royal Enfield</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#showcase" class="nav-link">Showcase</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#specs" class="nav-link">Specs</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Book Ride</a></li>
+            </ul>
+            <div class="nav-hamburger" id="nav-hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Progress Bar -->
+    <div class="scroll-progress">
+        <div class="progress-fill"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-left">
+                        <div class="hero-badge">Royal Enfield</div>
+                        <h1 class="hero-title">
+                            <span class="title-word">Continental</span>
+                            <span class="title-word">GT 650</span>
+                        </h1>
+                        <p class="hero-subtitle">Pure Café Racer DNA</p>
+                        <p class="hero-description">
+                            Born from the spirit of the swinging sixties, engineered for the modern rider. 
+                            Experience the perfect fusion of classic design and contemporary performance.
+                        </p>
+                        <div class="hero-actions">
+                            <button class="btn btn-primary" id="hero-cta">
+                                <span>Explore Now</span>
+                                <div class="btn-arrow">→</div>
+                            </button>
+                            <button class="btn btn-secondary" id="hero-specs">
+                                <span>View Specs</span>
+                            </button>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <div class="stat-number">649cc</div>
+                                <div class="stat-label">Engine</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">47hp</div>
+                                <div class="stat-label">Power</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">198kg</div>
+                                <div class="stat-label">Weight</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-right">
+                        <div class="hero-image-container">
+                            <div class="image-bg-glow"></div>
+                            <img src="assets/images/continental-gt-650.png" alt="Continental GT 650" class="hero-image" id="hero-image">
+                            <div class="image-reflection"></div>
+                        </div>
+                        <!-- <div class="floating-elements">
+                            <div class="float-element" style="--delay: 0s;">⚡</div>
+                            <div class="float-element" style="--delay: 1s;">🏍️</div>
+                            <div class="float-element" style="--delay: 2s;">💨</div>
+                        </div> -->
+                    </div>
+                </div>
+                <!-- <div class="scroll-indicator">
+                    <div class="scroll-mouse"></div>
+                    <span>Scroll to explore</span>
+                </div> -->
+            </div>
+        </section>
+
+        <!-- Showcase Section -->
+        <section id="showcase" class="showcase-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Product Showcase</div>
+                    <h2 class="section-title">Every Detail Matters</h2>
+                    <p class="section-subtitle">
+                        Explore the Continental GT 650's intricate design and engineering excellence
+                    </p>
+                </div>
+                
+                <div class="showcase-container">
+                    <div class="showcase-main">
+                        <div class="showcase-image-wrapper">
+                            <div class="showcase-background-glow"></div>
+                            <img src="assets/images/continental-gt-650.png" alt="Continental GT 650 Showcase" class="showcase-image" id="showcase-image">
+                            
+                            <!-- Interactive Hotspots -->
+                            <div class="hotspot" data-hotspot="engine" style="top: 45%; left: 35%;">
+                                <div class="hotspot-pulse"></div>
+                                <div class="hotspot-dot"></div>
+                                <div class="hotspot-tooltip">
+                                    <h4>649cc Twin Engine</h4>
+                                    <p>Parallel-twin powerhouse with modern fuel injection</p>
+                                </div>
+                            </div>
+                            
+                            <div class="hotspot" data-hotspot="tank" style="top: 25%; left: 50%;">
+                                <div class="hotspot-pulse"></div>
+                                <div class="hotspot-dot"></div>
+                                <div class="hotspot-tooltip">
+                                    <h4>Peanut Tank</h4>
+                                    <p>Classic café racer fuel tank design with 12.5L capacity</p>
+                                </div>
+                            </div>
+                            
+                            <div class="hotspot" data-hotspot="exhaust" style="top: 65%; right: 25%;">
+                                <div class="hotspot-pulse"></div>
+                                <div class="hotspot-dot"></div>
+                                <div class="hotspot-tooltip">
+                                    <h4>Twin Exhaust</h4>
+                                    <p>Signature Royal Enfield twin pipe exhaust system</p>
+                                </div>
+                            </div>
+                            
+                            <div class="hotspot" data-hotspot="brakes" style="top: 70%; left: 15%;">
+                                <div class="hotspot-pulse"></div>
+                                <div class="hotspot-dot"></div>
+                                <div class="hotspot-tooltip">
+                                    <h4>Disc Brakes</h4>
+                                    <p>320mm front disc with dual-channel ABS</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="showcase-controls">
+                            <button class="control-btn" id="zoom-in">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                                </svg>
+                            </button>
+                            <button class="control-btn" id="zoom-out">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19 13H5v-2h14v2z"/>
+                                </svg>
+                            </button>
+                            <button class="control-btn" id="reset-view">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="showcase-info">
+                        <div class="info-tabs">
+                            <button class="tab-btn active" data-tab="overview">Overview</button>
+                            <button class="tab-btn" data-tab="engine">Engine</button>
+                            <button class="tab-btn" data-tab="design">Design</button>
+                            <button class="tab-btn" data-tab="performance">Performance</button>
+                        </div>
+                        
+                        <div class="tab-content">
+                            <div class="tab-panel active" id="overview-panel">
+                                <h3>Continental GT 650</h3>
+                                <p>The Continental GT 650 is a modern interpretation of the classic café racer, featuring a 649cc parallel-twin engine, premium suspension, and authentic 1960s styling.</p>
+                                <div class="quick-specs">
+                                    <div class="spec">
+                                        <span class="spec-value">47 HP</span>
+                                        <span class="spec-label">Max Power</span>
+                                    </div>
+                                    <div class="spec">
+                                        <span class="spec-value">52 Nm</span>
+                                        <span class="spec-label">Torque</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="tab-panel" id="engine-panel">
+                                <h3>649cc Twin Engine</h3>
+                                <p>Air/oil-cooled parallel twin engine with 4 valves per cylinder, delivering smooth power across the rev range.</p>
+                                <ul class="feature-list">
+                                    <li>SOHC Configuration</li>
+                                    <li>Electronic Fuel Injection</li>
+                                    <li>Balancer Shaft</li>
+                                    <li>Oil-cooled System</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="tab-panel" id="design-panel">
+                                <h3>Café Racer DNA</h3>
+                                <p>Classic peanut tank, clip-on handlebars, and single seat configuration embody the true café racer spirit.</p>
+                                <ul class="feature-list">
+                                    <li>Authentic Styling</li>
+                                    <li>Chrome Accents</li>
+                                    <li>Racing Stripes</li>
+                                    <li>Premium Finish</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="tab-panel" id="performance-panel">
+                                <h3>Pure Performance</h3>
+                                <p>Track-tuned suspension, powerful braking, and aerodynamic design for the ultimate riding experience.</p>
+                                <ul class="feature-list">
+                                    <li>41mm Front Forks</li>
+                                    <li>Twin Shock Rear</li>
+                                    <li>Dual-Channel ABS</li>
+                                    <li>Pirelli Tires</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Key Features</div>
+                    <h2 class="section-title">Engineering Excellence</h2>
+                    <p class="section-subtitle">Discover what makes the Continental GT 650 extraordinary</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🏍️</div>
+                        <h3>649cc Twin Engine</h3>
+                        <p>Parallel twin cylinder engine delivering smooth power and torque across the entire rev range.</p>
+                        <div class="feature-specs">
+                            <span>47 bhp @ 7250 rpm</span>
+                            <span>52 Nm @ 5250 rpm</span>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Premium Suspension</h3>
+                        <p>41mm telescopic front forks and twin gas-charged shock absorbers for superior handling.</p>
+                        <div class="feature-specs">
+                            <span>Adjustable Preload</span>
+                            <span>Road & Track Tuned</span>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Café Racer Design</h3>
+                        <p>Authentic 1960s café racer aesthetics with modern engineering and safety features.</p>
+                        <div class="feature-specs">
+                            <span>Clip-on Handlebars</span>
+                            <span>Single Seat Config</span>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>Advanced Braking</h3>
+                        <p>Dual-channel ABS with 320mm front disc and 240mm rear disc for confident stopping power.</p>
+                        <div class="feature-specs">
+                            <span>ByBre Calipers</span>
+                            <span>Dual-Channel ABS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Specifications Section -->
+        <section id="specs" class="specs-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Technical Details</div>
+                    <h2 class="section-title">Complete Specifications</h2>
+                </div>
+                
+                <div class="specs-container">
+                    <div class="specs-tabs">
+                        <button class="specs-tab active" data-specs="engine">Engine</button>
+                        <button class="specs-tab" data-specs="dimensions">Dimensions</button>
+                        <button class="specs-tab" data-specs="performance">Performance</button>
+                        <button class="specs-tab" data-specs="features">Features</button>
+                    </div>
+                    
+                    <div class="specs-content">
+                        <div class="specs-panel active" id="engine-specs">
+                            <div class="specs-grid">
+                                <div class="spec-item">
+                                    <span class="spec-label">Engine Type</span>
+                                    <span class="spec-value">649cc, Air/Oil-cooled, Parallel Twin</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Max Power</span>
+                                    <span class="spec-value">47 bhp @ 7250 rpm</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Max Torque</span>
+                                    <span class="spec-value">52 Nm @ 5250 rpm</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Fuel System</span>
+                                    <span class="spec-value">Electronic Fuel Injection (EFI)</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="specs-panel" id="dimensions-specs">
+                            <div class="specs-grid">
+                                <div class="spec-item">
+                                    <span class="spec-label">Length x Width x Height</span>
+                                    <span class="spec-value">2122 x 789 x 1057 mm</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Wheelbase</span>
+                                    <span class="spec-value">1400 mm</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Kerb Weight</span>
+                                    <span class="spec-value">198 kg</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Fuel Tank</span>
+                                    <span class="spec-value">12.5 Liters</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="specs-panel" id="performance-specs">
+                            <div class="specs-grid">
+                                <div class="spec-item">
+                                    <span class="spec-label">Top Speed</span>
+                                    <span class="spec-value">160+ km/h</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Mileage</span>
+                                    <span class="spec-value">25-28 km/l</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">0-100 km/h</span>
+                                    <span class="spec-value">5.7 seconds</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Range</span>
+                                    <span class="spec-value">312-350 km</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="specs-panel" id="features-specs">
+                            <div class="specs-grid">
+                                <div class="spec-item">
+                                    <span class="spec-label">ABS</span>
+                                    <span class="spec-value">Dual Channel</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Suspension (F/R)</span>
+                                    <span class="spec-value">Telescopic / Twin Shock</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Tires</span>
+                                    <span class="spec-value">100/90 R18 | 130/70 R18</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Brakes</span>
+                                    <span class="spec-value">320mm F | 240mm R Disc</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Gallery</div>
+                    <h2 class="section-title">See It In Action</h2>
+                </div>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item large">
+                        <img src="assets/images/continental-gt-650.png" alt="Continental GT 650">
+                        <div class="gallery-overlay">
+                            <h4>Side Profile</h4>
+                            <p>Classic café racer silhouette</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images/continental-gt-650.png" alt="Continental GT 650">
+                        <div class="gallery-overlay">
+                            <h4>Front View</h4>
+                            <p>Aggressive stance</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images/continental-gt-650.png" alt="Continental GT 650">
+                        <div class="gallery-overlay">
+                            <h4>Engine Detail</h4>
+                            <p>649cc twin power</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images/continental-gt-650.png" alt="Continental GT 650">
+                        <div class="gallery-overlay">
+                            <h4>Dashboard</h4>
+                            <p>Analog gauges</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="contact" class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to Own Your Dream?</h2>
+                    <p>Experience the perfect blend of classic design and modern engineering</p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary btn-large" id="book-test-ride">
+                            <span>Book Test Ride</span>
+                            <div class="btn-arrow">→</div>
+                        </button>
+                        <button class="btn btn-secondary btn-large" id="download-brochure">
+                            <span>Download Brochure</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" class="modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Book Your Test Ride</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <form class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Full Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Email</label>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="tel" id="phone" required>
+                        <label for="phone">Phone</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="city" required>
+                            <option value="">Select City</option>
+                            <option value="mumbai">Mumbai</option>
+                            <option value="delhi">Delhi</option>
+                            <option value="bangalore">Bangalore</option>
+                            <option value="chennai">Chennai</option>
+                        </select>
+                        <label for="city">City</label>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">
+                    <span>Book Test Ride</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts - Load in correct order -->
+    <script>
+        // Simple fallback if external libraries fail
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                const loadingScreen = document.getElementById('loading-screen');
+                if (loadingScreen) {
+                    loadingScreen.style.opacity = '0';
+                    setTimeout(() => {
+                        loadingScreen.style.display = 'none';
+                    }, 500);
+                }
+            }, 1500);
+        });
+    </script>
+    
+    <!-- External Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    
+    <!-- Custom Scripts -->
+    <script src="js/main.js" defer></script>
+</body>
+</html>
